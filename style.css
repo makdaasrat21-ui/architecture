@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f1c;
+    color: white;
+}
+
+#topbar {
+    height: 50px;
+    background: #0f172a;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    font-weight: bold;
+}
+
+#sidebar {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 280px;
+    bottom: 0;
+    background: #111827;
+    padding: 10px;
+}
+
+#sidebar button {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#viewport {
+    position: absolute;
+    top: 50px;
+    left: 280px;
+    right: 0;
+    bottom: 0;
+    padding: 10px;
+}
+
+#engineCanvas {
+    width: 100%;
+    height: 90%;
+    background: #050814;
+    border: 1px solid #2563eb;
+}
+
+#manualPanel {
+    display: none;
+    position: fixed;
+    right: 20px;
+    top: 70px;
+    width: 320px;
+    background: #111827;
+    border: 1px solid #2563eb;
+    padding: 15px;
+}

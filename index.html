@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NGMEP v4 - Mining Operating System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="topbar">
+        NGMEP v4 | AI-Native Mining Engineering Operating System
+    </div>
+
+    <div id="sidebar">
+
+        <h3>Engineering Modules</h3>
+
+        <button onclick="loadModule('geometry')">Geometry Kernel</button>
+        <button onclick="loadModule('geology')">Geological Model</button>
+        <button onclick="loadModule('blockmodel')">Block Model Engine</button>
+        <button onclick="loadModule('engineering')">Mine Design</button>
+        <button onclick="loadModule('simulation')">Simulation Engine</button>
+        <button onclick="loadModule('economics')">Economic Model</button>
+
+        <hr>
+
+        <h3>AI Copilot</h3>
+
+        <input id="aiInput" placeholder="geometry / geology / simulate...">
+        <button onclick="runAI()">Execute</button>
+
+        <div id="aiOutput"></div>
+
+        <hr>
+
+        <button onclick="toggleManual()">📘 User Manual</button>
+
+    </div>
+
+    <div id="viewport">
+
+        <h2 id="viewportTitle">Digital Twin Workspace</h2>
+
+        <canvas id="engineCanvas"></canvas>
+
+    </div>
+
+    <!-- USER MANUAL -->
+    <div id="manualPanel">
+
+        <h2>NGMEP User Manual</h2>
+
+        <p><b>System Type:</b> Mining Engineering Digital Twin Platform</p>
+
+        <p><b>How it works:</b></p>
+
+        <ul>
+            <li>Select modules or use AI Copilot</li>
+            <li>System generates engineering visualization</li>
+            <li>Results appear in digital twin canvas</li>
+        </ul>
+
+        <p><b>AI Commands:</b></p>
+        <ul>
+            <li>geometry → grid system</li>
+            <li>geology → stratified earth model</li>
+            <li>block → ore block model</li>
+            <li>simulate → particle simulation</li>
+            <li>engineering → pit design</li>
+            <li>economics → financial model</li>
+        </ul>
+
+        <button onclick="toggleManual()">Close</button>
+
+    </div>
+
+    <script src="engine.js"></script>
+    <script src="ai.js"></script>
+    <script src="manual.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
